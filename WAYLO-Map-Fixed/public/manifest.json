@@ -1,0 +1,17 @@
+{
+  "name": "WAYLO · AKN",
+  "short_name": "WAYLO",
+  "description": "Map & navigation app by Ankit Das (AKN) with offline cache support",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f27a1a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/sw.js",
+      "sizes": "192x192",
+      "type": "application/javascript"
+    }
+  ]
+}

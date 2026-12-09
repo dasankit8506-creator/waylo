@@ -1,0 +1,17 @@
+{
+  "name": "WAYLO Maps",
+  "short_name": "WAYLO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#fff5e5",
+  "description": "Find your way. Even offline.",
+  "icons": [
+    {
+      "src": "/icons/waylo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
